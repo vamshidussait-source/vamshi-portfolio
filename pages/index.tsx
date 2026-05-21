@@ -14,8 +14,8 @@ const SEO = {
     "Vamshi Dussa — Frontend React Developer | Hyderabad | Immediate Joiner",
   description:
     "Frontend React Developer with 2.6 years of experience building scalable, production-grade React apps for Swiss banking systems. Skilled in React.js, Redux, TypeScript, Formik, REST APIs. Open to new opportunities in Hyderabad, India.",
-  url: "https://vamshidussa.dev", // ← change to your actual domain once deployed
-  image: "https://vamshidussa.dev/profile.jpg", // ← same
+  url: "https://vamshi-portfolio-gumk.vercel.app/", // ← change to your actual domain once deployed
+  image: "https://vamshi-portfolio-gumk.vercel.app/profile.jpg", // ← same
   keywords:
     "Vamshi Dussa, Frontend Developer, React Developer, React.js, Redux, TypeScript, JavaScript, Hyderabad, Infosys, Banking UI, Formik, Yup, Tailwind CSS, Frontend Engineer India",
 };
